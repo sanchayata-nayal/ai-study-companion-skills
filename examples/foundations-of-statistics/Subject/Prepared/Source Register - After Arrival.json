@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "handout": {
+    "path": "Handout.pdf",
+    "sha256": "a11e5705d218b676c8e1576816f2350d67c2486873b01d90bd731d647693b89d"
+  },
+  "weeks": [
+    {
+      "session": 1,
+      "topic": "Sampling",
+      "status": "current",
+      "pages": "1",
+      "version": "Current term",
+      "path": "Slides/Actual Week 1.pdf",
+      "sha256": "22f9b51c1bc6b64789da90d6d136c6a2c30a4795da7f8d42af895957a7df9a59"
+    },
+    {
+      "session": 2,
+      "topic": "Regression",
+      "status": "current",
+      "pages": "1",
+      "version": "Current term",
+      "path": "Slides/Actual Week 2.pdf",
+      "sha256": "d55ff231915d02effa7ef3bd795f6efb1996626c6de76a3e4e742f596471e85e"
+    },
+    {
+      "session": 3,
+      "topic": "Model checking",
+      "status": "current",
+      "pages": "1",
+      "version": "Current term",
+      "path": "Slides/Actual Week 3.pdf",
+      "sha256": "046b4c965bf49903586a3f67fb4600dacfd801cd2c03783f6d55ead17b41507e"
+    }
+  ],
+  "books": [
+    {
+      "title": "Statistics Practice Notes",
+      "required_edition": "2nd",
+      "found_edition": "1st",
+      "status": "mismatch",
+      "path": "Books/Statistics Practice Notes Edition 1.pdf",
+      "sha256": "4cddc8d06e20db81b521495eb801e4c8b269b4e79347a0bd1a9fb739431239f2"
+    }
+  ],
+  "papers": [
+    {
+      "path": "Past Question Papers/Paper A scan.pdf",
+      "sha256": "2e213dca07b090186e56463fa327acbc6fc6b5e34415f7f264dad13c56fdd1af"
+    }
+  ],
+  "master_bank": {
+    "path": "Prepared/Master Topic Wise Questions.pdf",
+    "sha256": "13ad7344902a441c6a1f2eedf8b9fba13ccf396f6570df488afceb1d7bacc04f"
+  },
+  "expected_questions": [
+    {
+      "id": "STAT-A-Q1a",
+      "paper": "Past Question Papers/Paper A scan.pdf",
+      "source_page": 1
+    },
+    {
+      "id": "STAT-A-Q1b",
+      "paper": "Past Question Papers/Paper A scan.pdf",
+      "source_page": 1
+    },
+    {
+      "id": "STAT-A-Q2",
+      "paper": "Past Question Papers/Paper A scan.pdf",
+      "source_page": 1
+    },
+    {
+      "id": "STAT-A-Q3",
+      "paper": "Past Question Papers/Paper A scan.pdf",
+      "source_page": 1
+    }
+  ],
+  "master_entries": [
+    {
+      "id": "STAT-A-Q1a",
+      "status": "included",
+      "master_page": 1
+    },
+    {
+      "id": "STAT-A-Q1b",
+      "status": "included",
+      "master_page": 1
+    },
+    {
+      "id": "STAT-A-Q2",
+      "status": "included",
+      "master_page": 1
+    },
+    {
+      "id": "STAT-A-Q3",
+      "status": "included",
+      "master_page": 1
+    }
+  ]
+}

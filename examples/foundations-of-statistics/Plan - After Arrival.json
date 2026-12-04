@@ -1,0 +1,150 @@
+{
+  "subject": "STAT 101 Foundations of Statistics",
+  "subject_root": "Subject",
+  "output_root": "Study Projects",
+  "max_upload_files": 5,
+  "source_register": "Prepared/Source Register - After Arrival.json",
+  "source_policy": {
+    "allowed_source_kinds": [
+      "handout",
+      "lecture_slides",
+      "topic_question_bank"
+    ],
+    "required_source_kinds": [
+      "handout",
+      "lecture_slides",
+      "topic_question_bank"
+    ],
+    "excluded_directories": [
+      "Books",
+      "Past Question Papers"
+    ],
+    "reject_excluded_content_hashes": true
+  },
+  "projects": [
+    {
+      "id": "01",
+      "name": "STAT 1 - Sampling",
+      "sessions": [
+        1
+      ],
+      "scope": [
+        "Sampling"
+      ],
+      "purpose": "Learn and practice sampling.",
+      "phase": "Learning",
+      "estimated_hours": {
+        "min": 1,
+        "max": 2
+      },
+      "instructions": "Week 1, Sampling. Current deck.\nUse the handout for scope. Start with a time estimate, cite file and page, teach one example, and ask the learner to try a changed case.",
+      "study_context": "Week 1, Sampling. Current deck.",
+      "starting_prompt": "Week 1, Sampling. Current deck.\nShow me the source you can read and one first exercise in sampling.",
+      "continuation_prompt": "Resume from my handoff. Check the current source and offer one next step.",
+      "question_ids": [
+        "STAT-A-Q1a",
+        "STAT-A-Q1b"
+      ],
+      "sources": [
+        {
+          "path": "Handout.pdf",
+          "kind": "handout",
+          "reason": "Official fictional syllabus"
+        },
+        {
+          "path": "Prepared/Week 1 Question Bank.pdf",
+          "kind": "topic_question_bank",
+          "reason": "Focused authentic examples in the fictional course"
+        },
+        {
+          "path": "Slides/Actual Week 1.pdf",
+          "kind": "lecture_slides",
+          "role": "Lecture slides",
+          "reason": "Current deck"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "name": "STAT 2 - Regression",
+      "sessions": [
+        2
+      ],
+      "scope": [
+        "Regression"
+      ],
+      "purpose": "Learn and practice regression.",
+      "phase": "Learning",
+      "estimated_hours": {
+        "min": 1,
+        "max": 2
+      },
+      "instructions": "Week 2, Regression. Current deck.\nUse the handout for scope. Start with a time estimate, cite file and page, teach one example, and ask the learner to try a changed case.",
+      "study_context": "Week 2, Regression. Current deck.",
+      "starting_prompt": "Week 2, Regression. Current deck.\nShow me the source you can read and one first exercise in regression.",
+      "continuation_prompt": "Resume from my handoff. Check the current source and offer one next step.",
+      "question_ids": [
+        "STAT-A-Q2"
+      ],
+      "sources": [
+        {
+          "path": "Handout.pdf",
+          "kind": "handout",
+          "reason": "Official fictional syllabus"
+        },
+        {
+          "path": "Prepared/Week 2 Question Bank.pdf",
+          "kind": "topic_question_bank",
+          "reason": "Focused authentic examples in the fictional course"
+        },
+        {
+          "path": "Slides/Actual Week 2.pdf",
+          "kind": "lecture_slides",
+          "role": "Lecture slides",
+          "reason": "Reviewed current deck"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "name": "STAT 3 - Model checking",
+      "sessions": [
+        3
+      ],
+      "scope": [
+        "Model checking"
+      ],
+      "purpose": "Learn and practice model checking.",
+      "phase": "Learning",
+      "estimated_hours": {
+        "min": 1,
+        "max": 2
+      },
+      "instructions": "Week 3, Model checking. Current deck.\nUse the handout for scope. Start with a time estimate, cite file and page, teach one example, and ask the learner to try a changed case.",
+      "study_context": "Week 3, Model checking. Current deck.",
+      "starting_prompt": "Week 3, Model checking. Current deck.\nShow me the source you can read and one first exercise in model checking.",
+      "continuation_prompt": "Resume from my handoff. Check the current source and offer one next step.",
+      "question_ids": [
+        "STAT-A-Q3"
+      ],
+      "sources": [
+        {
+          "path": "Handout.pdf",
+          "kind": "handout",
+          "reason": "Official fictional syllabus"
+        },
+        {
+          "path": "Prepared/Week 3 Question Bank.pdf",
+          "kind": "topic_question_bank",
+          "reason": "Focused authentic examples in the fictional course"
+        },
+        {
+          "path": "Slides/Actual Week 3.pdf",
+          "kind": "lecture_slides",
+          "role": "Lecture slides",
+          "reason": "Reviewed current deck"
+        }
+      ]
+    }
+  ]
+}
