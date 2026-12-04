@@ -1,13 +1,20 @@
-__pycache__/
-*.py[cod]
-.venv/
-.env
-.env.*
-*.zip
-Study Progress.md
+# Local course data and generated outputs
+/subjects/
+/.local/
 Study Projects/
+Study Progress.md
 .builder-manifest.json
 .*.study-builder.lock
 .*.study-builder-recovery/
 .study-project-stage-*/
 .study-builder-cleared-*/
+
+# Python and local configuration
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+
+# Release downloads
+*.zip

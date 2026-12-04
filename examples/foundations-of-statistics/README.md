@@ -10,8 +10,8 @@ Want to use only a study chat? Open [Try without Python](TRY_WITHOUT_PYTHON.md) 
 2. From the package root, run the following commands. On Windows you can use `py` in place of `python`.
 
 ```text
-python study-companion-builder/scripts/build_projects.py "examples/foundations-of-statistics/Plan - First Build.json" --validate-only
-python study-companion-builder/scripts/build_projects.py "examples/foundations-of-statistics/Plan - First Build.json"
+python .agents/skills/study-companion-builder/scripts/build_projects.py "examples/foundations-of-statistics/Plan - First Build.json" --validate-only
+python .agents/skills/study-companion-builder/scripts/build_projects.py "examples/foundations-of-statistics/Plan - First Build.json"
 ```
 
 3. Open the three generated folders under `examples/foundations-of-statistics/Study Projects`. Sampling has a current deck and four uploads. Regression has four uploads and is provisional. Model checking has three uploads and one reserved slot while it waits for the actual deck. Each project fits its five-file budget.
@@ -19,11 +19,11 @@ python study-companion-builder/scripts/build_projects.py "examples/foundations-o
 
 ## Add the actual decks
 
-Copy both files in `Late Arrival/` into `Subject/Slides/`. The after-arrival plan uses the reviewed register for that delivery. From the package root, preview and then apply it.
+Copy both files in `Late Arrival/` into `Subject/Slides/`. Follow the [actual-slide refresh guide](../../.agents/skills/study-companion-builder/references/actual-slide-refresh.md) for review and approval boundaries. This example provides pre-reviewed source register versions and exercises the preview and local application after review. The after-arrival plan uses the reviewed register for that delivery. From the package root, preview and then apply it.
 
 ```text
-python study-companion-builder/scripts/build_projects.py "examples/foundations-of-statistics/Plan - After Arrival.json" --preview
-python study-companion-builder/scripts/build_projects.py "examples/foundations-of-statistics/Plan - After Arrival.json"
+python .agents/skills/study-companion-builder/scripts/build_projects.py "examples/foundations-of-statistics/Plan - After Arrival.json" --preview
+python .agents/skills/study-companion-builder/scripts/build_projects.py "examples/foundations-of-statistics/Plan - After Arrival.json"
 ```
 
 The preview should remove the Week 2 fallback upload, add the two actual decks to the appropriate projects, and show new instructions, context and starting prompts for Weeks 2 and 3. Week 1 should be absent from the change list. Your Week 2 progress note stays in place. The wrong-edition book remains a source-register warning.

@@ -37,8 +37,8 @@
         "min": 1,
         "max": 2
       },
-      "instructions": "Week 1, Sampling. Current deck.\nUse the handout for scope. Start with a time estimate, cite file and page, teach one example, and ask the learner to try a changed case.",
-      "study_context": "Week 1, Sampling. Current deck.",
+      "instructions": "Week 1, Sampling. Current deck.\nUse the handout for scope. Start with a time estimate, cite file and page, teach one example, and ask the learner to try a changed case.\n\nOffer the four optional study modes in Study Context at the learner’s request. Keep the selected topic and verified source scope visible.\n\nFor a named chat routine, use the matching entry under Chat routines in Study Context.md. Ask for the recipe or source if it is unavailable.",
+      "study_context": "Week 1, Sampling. Current deck.\n\n## Optional study modes\n- Implementation. Use a small sampling simulation. Compare a random sample to one with biased selection. Ask for a prediction and one failure-case test.\n- Research. Use dated primary evidence for this topic, identify a limitation, and propose a small comparison.\n- Industry relevance. Look for a documented use and show the operating constraint that matters.\n- Semester 4 dissertation guide. Assess scope, gap, feasibility, evaluation and contribution. Cite the evidence for the candidate rating. Suggest a topic pairing and a first experiment.\n\n## Chat routines\n- Show workflow status. Show the visible named stage table and verified percentage using the current handoff.\n- Review new actual slides. Verify the deck against the handout before proposing a source change.\n- Implementation mode, Research mode, Industry relevance, or Semester 4 dissertation guide. Follow the corresponding study mode above for the requested topic.",
       "starting_prompt": "Week 1, Sampling. Current deck.\nShow me the source you can read and one first exercise in sampling.",
       "continuation_prompt": "Resume from my handoff. Check the current source and offer one next step.",
       "question_ids": [
@@ -79,8 +79,8 @@
         "min": 1,
         "max": 2
       },
-      "instructions": "Week 2, Regression. Current deck.\nUse the handout for scope. Start with a time estimate, cite file and page, teach one example, and ask the learner to try a changed case.",
-      "study_context": "Week 2, Regression. Current deck.",
+      "instructions": "Week 2, Regression. Current deck.\nUse the handout for scope. Start with a time estimate, cite file and page, teach one example, and ask the learner to try a changed case.\n\nOffer the four optional study modes in Study Context at the learner’s request. Keep the selected topic and verified source scope visible.\n\nFor a named chat routine, use the matching entry under Chat routines in Study Context.md. Ask for the recipe or source if it is unavailable.",
+      "study_context": "Week 2, Regression. Current deck.\n\n## Optional study modes\n- Implementation. Fit a small regression model and inspect the prediction and residual on a new point. Ask for a prediction and one failure-case test.\n- Research. Use dated primary evidence for this topic, identify a limitation, and propose a small comparison.\n- Industry relevance. Look for a documented use and show the operating constraint that matters.\n- Semester 4 dissertation guide. Assess scope, gap, feasibility, evaluation and contribution. Cite the evidence for the candidate rating. Suggest a topic pairing and a first experiment.\n\n## Chat routines\n- Show workflow status. Show the visible named stage table and verified percentage using the current handoff.\n- Review new actual slides. Verify the deck against the handout before proposing a source change.\n- Implementation mode, Research mode, Industry relevance, or Semester 4 dissertation guide. Follow the corresponding study mode above for the requested topic.",
       "starting_prompt": "Week 2, Regression. Current deck.\nShow me the source you can read and one first exercise in regression.",
       "continuation_prompt": "Resume from my handoff. Check the current source and offer one next step.",
       "question_ids": [
@@ -120,8 +120,8 @@
         "min": 1,
         "max": 2
       },
-      "instructions": "Week 3, Model checking. Current deck.\nUse the handout for scope. Start with a time estimate, cite file and page, teach one example, and ask the learner to try a changed case.",
-      "study_context": "Week 3, Model checking. Current deck.",
+      "instructions": "Week 3, Model checking. Current deck.\nUse the handout for scope. Start with a time estimate, cite file and page, teach one example, and ask the learner to try a changed case.\n\nOffer the four optional study modes in Study Context at the learner’s request. Keep the selected topic and verified source scope visible.\n\nFor a named chat routine, use the matching entry under Chat routines in Study Context.md. Ask for the recipe or source if it is unavailable.",
+      "study_context": "Week 3, Model checking. Current deck.\n\n## Optional study modes\n- Implementation. Compare residual plots from a linear fit and a fit that allows curvature. Ask for a prediction and one failure-case test.\n- Research. Use dated primary evidence for this topic, identify a limitation, and propose a small comparison.\n- Industry relevance. Look for a documented use and show the operating constraint that matters.\n- Semester 4 dissertation guide. Assess scope, gap, feasibility, evaluation and contribution. Cite the evidence for the candidate rating. Suggest a topic pairing and a first experiment.\n\n## Chat routines\n- Show workflow status. Show the visible named stage table and verified percentage using the current handoff.\n- Review new actual slides. Verify the deck against the handout before proposing a source change.\n- Implementation mode, Research mode, Industry relevance, or Semester 4 dissertation guide. Follow the corresponding study mode above for the requested topic.",
       "starting_prompt": "Week 3, Model checking. Current deck.\nShow me the source you can read and one first exercise in model checking.",
       "continuation_prompt": "Resume from my handoff. Check the current source and offer one next step.",
       "question_ids": [

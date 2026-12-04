@@ -1,0 +1,4 @@
+interface:
+  display_name: "Study Companion Builder"
+  short_description: "Verify course sources and build study companions"
+  default_prompt: "Use $study-companion-builder to verify my course sources and build study companions for ChatGPT, Claude, or Gemini."

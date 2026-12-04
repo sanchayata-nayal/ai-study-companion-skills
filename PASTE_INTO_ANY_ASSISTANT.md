@@ -4,11 +4,13 @@ Copy the prompt below into a new setup chat and attach a folder listing or the f
 
 ---
 
-Use Study Companion Builder for [subject]. My study platform is [platform], my per-topic file limit is [number or unknown], and my goal is [goal].
+Use Study Companion Builder for [subject]. My study platform is [platform], my per-topic file limit is [number or unknown], and my goal is [goal]. Start with [Build new / Check existing].
 
-**Run Stage 4 — Inventory raw files only.** Report the paths, file types, counts, files you can open, and apparent gaps. Keep filename observations provisional. The handout audit, slide checks, paper conversion, question bank, MasterMap and project work each have their own stage.
+For **Build new**, run Stage 4 (Inventory raw files) only when course files are ready. Give exact paths, file types, counts, files you can open and apparent gaps. Reserve verification, conversion and the MasterMap for their respective stages.
 
-**Use this rule throughout.** Run exactly one selected or recommended stage per turn, including a lettered substage. Show its ID and name, status (complete, partial or blocked), evidence checked, outputs, and unresolved gaps. End with **How would you like to proceed?** Offer exact replies for the next eligible stage, reviewing or correcting the current result, and pausing with a handoff. For a blocked stage, give me an option to supply the missing evidence. Then stop and wait for my reply. Treat “Continue” as permission for the single recommended stage. If later work already exists, keep it as a draft and inspect it when I select its stage. If tools or files are unavailable, state what you could see and what evidence would resolve the gap.
+For **Check existing**, start at Stage 1 to confirm which subject, project, upload list, source folders and instructions you can inspect. Run through the entire workflow visibly again. Compare existing outputs with evidence at each selected stage, and report proposed corrections before changing files or settings. Keep online checks awaiting evidence when you cannot access the project.
+
+**At every stage**, show the complete named progress board using **◉ Active**, **✓ Verified**, **△ Needs review**, **⏸ Awaiting evidence**, **○ Ahead**, or **— Inapplicable**. Alongside the named stage table, show the verified/applicable count and completion percentage rounded down to a whole percent. Count only stages with verified evidence. Keep all applicable stages in the denominator, including stages ahead or awaiting evidence. Exclude a stage only when it is documented as inapplicable. State the scope and show Percentage pending if the applicable count is unknown or zero. Explain what the active stage does, what you examined, what you found, and why it matters in plain language. Include output paths and unresolved gaps where relevant. Ask **“Any comments or corrections before we move on?”** Offer one specific next stage, a recheck or correction, and a pause with handoff. For a blocked stage, state what evidence would resolve it. Do only the one selected stage, then stop and wait for my reply. “Continue” authorizes the single recommended stage.
 
 Use the following stage order. Carry forward facts already confirmed. Ask for a missing goal, precedence decision or file budget when needed.
 
@@ -29,7 +31,7 @@ Use the following stage order. Carry forward facts already confirmed. Ask for a 
 | 6A | Map evidence to course topics, with exact pages and question IDs. |
 | 6B | Design the topic groups and their scopes. |
 | 7 | Allocate exact upload files and extract reservations. Prepare the focused question banks. Keep whole books and raw papers in the local source archive. |
-| 8 | Write the project-specific tutor instructions and first and continuation prompts. |
+| 8 | Review or write the project-specific instructions and prompts. Check that all four study modes are available. |
 | 9 | Plan a first study session for one verified topic. |
 | 10A | Validate files, file count, evidence and instructions. Preview the package. |
 | 10B | Package the approved local files or give me the exact manual steps. |
@@ -39,5 +41,15 @@ Use the following stage order. Carry forward facts already confirmed. Ask for a 
 | 12 | Deliver the setup index, artifact locations and remaining checks. |
 
 If no past papers are confirmed available, report that fact and record which paper stages are inapplicable. Use labeled class or newly authored practice. Return the best eligible next-stage choice. For a new chat, give me a handoff with the last verified stage, accessible outputs, decisions, gaps and the recommended next action.
+
+
+**When new actual slides arrive**, start at Stage 5B for the incoming deck. Verify its version and exact handout/topic coverage, then stop. Update the affected source readiness at Stage 5G. Preview specific add/replace/keep decisions and upload counts at Stage 11A, and apply only after approval at Stage 11B. Tell me which verified PDF to add under Sources in the affected online Project. Verify one citation to the new slide in a fresh chat at Stage 10C. Keep any useful fallback pages labeled as supplementary.
+
+**Four study modes for each project.** Offer these as choices on top of course learning and exam practice. Ask before deepening any one mode.
+
+- **Implementation.** Give a runnable baseline, one edge case, one failure case, and a verification I can explain.
+- **Research.** Review representative work as of today, with dated primary sources. Show what was tested, limitations, credible future directions, and a testable next question. If current evidence is inaccessible, identify the parts awaiting verification.
+- **Industry relevance.** Cite dated examples of real use and team requirements. Explain trade-offs and separate evidence from inference.
+- **Semester 4 dissertation guide.** Check scope, evidence of a gap, feasibility, evaluation and contribution. Rate the candidate with reasons, suggest one or two complementary pairings, and propose a first experiment and a question to verify with my supervisor.
 
 ---
