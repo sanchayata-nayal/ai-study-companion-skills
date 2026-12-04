@@ -6,10 +6,10 @@ Turn raw course materials into topic-based study companions. Pick the easiest ro
 
 1. Open a new chat and paste the prompt from [PASTE_INTO_ANY_ASSISTANT.md](PASTE_INTO_ANY_ASSISTANT.md).
 2. Attach your current handout and the first batch of actual course files. Start with one topic if attachment capacity is tight. Keep the full original course files in your own approved storage.
-3. Check the source-readiness report. The assistant suggests the next stage and pauses for your direction. Reply **Continue** when you are satisfied with the stated evidence and gaps.
+3. Review **Stage 4 — Inventory raw files**. The assistant reports one stage and waits for your choice. Reply **Continue** to run the single recommended next stage, or choose review or pause.
 4. Use the generated instructions and attach the listed material. Start with one topic and try the retrieval checks below.
 
-For a particular task, start with the [stage prompts](study-companion-builder/references/stage-prompts.md). They cover all 12 stages, the source-preparation checks, and resuming in a new chat. Request one pass if you prefer to proceed through independent stages without pausing at each checkpoint.
+Use the [stage prompts](study-companion-builder/references/stage-prompts.md) for the scope, output and next options for each stage. Source validation, the source-readiness report, and the MasterMap are separate stages. The assistant offers the next eligible choice at the end of every stage.
 
 | Where to study | Where to put the instructions | Where to attach reviewed study files |
 | --- | --- | --- |
@@ -30,7 +30,7 @@ For a study-chat pilot, ask it to locate a concept with its filename and page, e
 
 ## Use Codex or the local builder
 
-Copy the `study-companion-builder` folder into your Codex skills directory. On Windows the default is `%USERPROFILE%\.codex\skills\` and on macOS/Linux it is `~/.codex/skills/`. If you set `CODEX_HOME`, use its `skills` folder. Invoke `$study-companion-builder` and give it your course folder.
+Place the `study-companion-builder` folder in `.agents/skills/` under your local workspace root. Open that workspace in Codex, then invoke `$study-companion-builder` and name the subject folder. The [official local skill setup guide](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills) also lists a user-wide location.
 
 The optional local builder uses Python 3.10 or later and the standard library. The Tkinter interface offers Validate, Preview, and Build. Both interfaces enforce the plan's file budget, package reviewed inputs and preserve learner-owned progress. A structured source register tracks evidence versions, real question IDs and slide availability. Semantic review still comes from inspecting the course files.
 

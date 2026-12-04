@@ -1,104 +1,135 @@
 # Study Companion Builder stage prompts
 
-Use these prompts with the Study Companion Builder skill in Codex, or copy any one into a ChatGPT, Claude, or Gemini chat. Replace bracketed text. Attach the materials for that stage or paste a handoff from your previous chat. The assistant can check only the files it can access.
+Run one stage at a time in Codex, ChatGPT, Claude, or Gemini. Replace bracketed text with your subject and attach the files needed for that stage. Reply **Continue** only when you want the one recommended next stage.
 
-## Start in guided mode
+## Start with this message
 
-> Help me build study companions for [subject] on [platform]. My main goal is [goal]. Use guided mode. Look at the files and handoff I provide, identify the earliest unfinished stage relevant to my goal, and work through it. At each checkpoint, show what was verified, what needs attention, and one recommended next step. Give me the exact message I can send to continue.
+> Use Study Companion Builder for [subject]. Run **Stage 4 — Inventory raw files only**. Show the actual paths, counts, accessible files and apparent gaps. End with options to continue to Stage 5A, review the inventory, or pause. Wait for my choice.
 
-In guided mode, a simple **Continue** is enough in the same chat. Review the source-readiness report before topic design, the topic groups and file allocation before packaging, and the refresh preview before updating existing local files. If a required source is missing, the assistant should ask for that source or explain the provisional option. When you explicitly request one pass, the assistant can work through the stages within your requested scope and report any blockers.
+At the end of each stage, expect its ID, status, verified outputs, gaps and next choices. A blocked stage offers a way to supply evidence or pause. A later-stage draft stays pending until its own review. Check evidence requirements before selecting a specific stage.
 
-| Stage | What to provide | What you should get |
-| --- | --- | --- |
-| [1. Set the study goal](#1-set-the-study-goal) | Subject and goals | Brief and open decisions |
-| [2. Set source precedence](#2-set-source-precedence) | Official handout and available source types | Source hierarchy and conflicts |
-| [3. Set the upload budget](#3-set-the-upload-budget) | Platform and account limit | File budget including reserves |
-| [4. Inventory the raw files](#4-inventory-the-raw-files) | Folder listing and accessible files | Inventory and missing items |
-| [5. Clean and verify sources](#5-clean-and-verify-sources) | Actual source documents | Readiness report and register |
-| [6. Map topics and design projects](#6-map-topics-and-design-projects) | Readiness report and verified files | Topic-to-project and evidence map |
-| [7. Allocate exact readings](#7-allocate-exact-readings) | Topic groups and reading files | Exact allocations and slot counts |
-| [8. Write tutor instructions](#8-write-tutor-instructions) | Approved groups and allocations | Paste-in instructions and prompts |
-| [9. Design the first study session](#9-design-the-first-study-session) | One selected unit and its sources | A short session and practice plan |
-| [10. Validate, package, and pilot](#10-validate-package-and-pilot) | Reviewed plan and source files | Verified local setup and pilot checklist |
-| [11. Review or refresh a pack](#11-review-or-refresh-a-pack) | Current plan, new files, progress note | Exact update list and preview |
-| [12. Deliver and hand off](#12-deliver-and-hand-off) | Completed or partially completed setup | Setup index and continuation note |
+| Stage | Expected result |
+| --- | --- |
+| [1. Set the study goal](#1-set-the-study-goal) | A brief and any decisions that affect the goal. |
+| [2. Set source precedence](#2-set-source-precedence) | A source hierarchy and a list of known conflicts. |
+| [3. Set the upload budget](#3-set-the-upload-budget) | A working file limit with a reservation rule. |
+| [4. Inventory raw files](#4-inventory-raw-files) | An inventory of accessible files, types, counts, and apparent gaps. |
+| [5A. Verify the handout](#5a-verify-the-handout) | The verified handout and official list of sessions. |
+| [5B. Audit the slides](#5b-audit-the-slides) | A session-to-deck ledger and a list of missing or provisional decks. |
+| [5C. Prepare the past papers](#5c-prepare-the-past-papers) | A paper inventory, reviewed working copies where needed, and stable original question IDs. |
+| [5D. Build the master question bank](#5d-build-the-master-question-bank) | A single subject-wide topic bank with source citations. |
+| [5E. Audit question coverage](#5e-audit-question-coverage) | Exact coverage reconciliation and a list of exceptions. |
+| [5F. Verify the book editions](#5f-verify-the-book-editions) | An edition and table-of-contents register with unresolved sources. |
+| [5G. Report source readiness](#5g-report-source-readiness) | The learner-facing readiness report and structured source register. |
+| [5H. Create or review the MasterMap](#5h-create-or-review-the-mastermap) | A verified chapter-to-session map or a clearly marked draft. |
+| [6A. Map the evidence](#6a-map-the-evidence) | A joined evidence map across sessions, slides, questions, readings and labs. |
+| [6B. Design the topic projects](#6b-design-the-topic-projects) | Proposed topic groups, prerequisites, and initial file counts. |
+| [7. Allocate the project files](#7-allocate-the-project-files) | Exact upload lists, focused question banks, extract reservations and counts. |
+| [8. Write the tutor instructions](#8-write-the-tutor-instructions) | Project instructions, starter prompts, and continuation prompts. |
+| [9. Design the first study session](#9-design-the-first-study-session) | A short first session and one practice path. |
+| [10A. Validate the plan](#10a-validate-the-plan) | A validation report and exact changes for review. |
+| [10B. Package the local files](#10b-package-the-local-files) | The verified local upload pack. |
+| [10C. Pilot one online study project](#10c-pilot-one-online-study-project) | Pilot results or a named pending check. |
+| [11A. Preview a refresh](#11a-preview-a-refresh) | An exact add, replace, retain or remove list for an existing pack. |
+| [11B. Apply the reviewed refresh](#11b-apply-the-reviewed-refresh) | The updated pack and verified progress preservation. |
+| [12. Deliver the setup](#12-deliver-the-setup) | A handoff with file locations, limits and pending checks. |
 
 ## 1. Set the study goal
 
-> Run stage 1 for [subject]. My goal is [understand the material / prepare for an exam / implement what I learn]. I plan to use [platform], and my current priorities are [topics or deadline]. Write a short brief with my scope, outcomes, and open decisions. Ask only for details that would change the plan. Stop at the brief.
+> Run **Stage 1 — Set the study goal only**. Confirm my subject, learning goal, intended study platform, and any real deadline. Keep known decisions and ask only for the missing information that affects the setup. Report the result, give me options for what to do next, and wait for my choice.
 
 ## 2. Set source precedence
 
-> Run stage 2 for [subject]. Use the attached current handout as the authority for syllabus and assessment rules. Identify which files show what was taught in class, which are older decks or professor references, and which are supplementary readings or exam evidence. List conflicts and unverified assumptions. Explain which source you would follow for each conflict and why.
+> Run **Stage 2 — Set source precedence only**. Set the evidence rules for this course. Identify which material governs syllabus and assessment, what shows actual teaching, and what serves as supporting material. Record any known conflicts or unknowns. Report the result, give me options for what to do next, and wait for my choice.
 
 ## 3. Set the upload budget
 
-> Run stage 3. I will study in [platform] and my account accepts [number] files per topic. Set my working budget, including generated context, focused question banks, and slots reserved for missing slides or reading extracts. List which files stay local. If the platform or number is still unclear, ask before committing to an allocation.
+> Run **Stage 3 — Set the upload budget only**. Record the receiving platform's per-topic file limit. Count generated context and reserve space for pending uploads. Report the budget and defer file allocation. Report the result, give me options for what to do next, and wait for my choice.
 
-## 4. Inventory the raw files
+## 4. Inventory raw files
 
-> Run stage 4 on [folder or attached files]. List the handout, slides, raw papers, books, reading extracts, and optional labs or notes. For each item record what you could actually open and what you inferred from its name. Flag gaps, duplicates, unknown versions, and scans that may need OCR. Give me the exact files to supply next.
+> Run **Stage 4 — Inventory raw files only**. List the files for this subject under their actual paths. Count them by type, note which files can be opened and flag apparent gaps and numbering anomalies. Treat the filename observations as provisional. Finish with the inventory and options. Leave conversions, week-to-deck matching, past-paper analysis, and the MasterMap for their own stages. Report the result, give me options for what to do next, and wait for my choice.
 
-## 5. Clean and verify sources
+## 5A. Verify the handout
 
-> Run stage 5 using the current handout and inventory. Work on copies. Prepare the handout PDF and searchable slide PDFs for the weeks in the handout. Reconcile the master question bank with every paper and subpart. Check book editions and report any gaps. Return the source-readiness report and a structured register before mapping or designing projects.
+> Run **Stage 5A — Verify the handout only**. Check the current handout, course term, session list, bibliography, and assessment rules. If needed, prepare a readable PDF working copy and verify the conversion. Use only facts supported by the handout. Report the result, give me options for what to do next, and wait for my choice.
 
-Use one of these smaller prompts when only part of the stage needs attention.
+## 5B. Audit the slides
 
-**5A. Prepare the handout**
+> Run **Stage 5B — Audit the slides only**. Match actual deck topics and pages to the verified handout sessions. Check searchability and important visuals. Prepare searchable working copies as needed. Record missing weeks and label fallbacks by provenance. Report the result, give me options for what to do next, and wait for my choice.
 
-> Prepare the current official handout as a readable PDF. Verify its term, expected weeks, syllabus boundaries, assessment rules and bibliography. Compare any converted copy with the original. Flag unreadable or conflicting details and tell me exactly which page or source is needed.
+## 5C. Prepare the past papers
 
-**5B. Prepare and reconcile slides**
+> Run **Stage 5C — Prepare the past papers only**. Record every original paper or archive member, its printed identity, and duplicates or exceptions. Make searchable working copies where needed. Record stable IDs for each original question and subpart. Keep the originals in place. Report the result, give me options for what to do next, and wait for my choice.
 
-> Use the handout to check every expected week against the available decks. Prepare searchable PDF copies where tools permit. Spot-check rendered figures, symbols, equations and page order. Classify each week as current, previous-semester, professor reference, or missing. For a gap, ask first for the previous-semester deck, then for the professor’s reference deck. Mark fallback coverage provisional and identify what to swap when the actual deck arrives.
+## 5D. Build the master question bank
 
-**5C. Build and audit the master question bank**
+> Run **Stage 5D — Build the master question bank only**. Build the master topic-wise bank from the reviewed papers using handout topics. Preserve original wording, marks, visuals, question IDs and source pages. Clearly label any solution-only or unusable material. Report the result, give me options for what to do next, and wait for my choice.
 
-> Start with every document in [Past Question Papers folder or attached batch]. Record each original question and subpart with a stable ID, original wording, marks and source page where available. Keep figures and tables where needed. Build the master topic-wise bank and independently compare its IDs with the original inventory. Report duplicates, missing IDs, source exceptions, and any file you could not read. If there are confirmed to be no papers, record that and use labeled class examples or new practice.
+## 5E. Audit question coverage
 
-**5D. Verify book editions and extracts**
+> Run **Stage 5E — Audit question coverage only**. Independently compare each original question and subpart against the master bank. Check exact ID sets, rendered wording, marks and source pages. Report omissions, duplicates and traceability gaps. Report the result, give me options for what to do next, and wait for my choice.
 
-> Compare every title and required edition in the handout with the supplied book PDFs. Flag unavailable, mismatched, or unverified editions. Point to authorized copies where accessible. Check available extracts against the expected chapter and page range. Keep whole books in the local source archive.
+## 5F. Verify the book editions
 
-**5E. Report readiness**
+> Run **Stage 5F — Verify the book editions only**. Compare the bibliography against the supplied books and authorized tables of contents. Verify title, edition, format and chapter names. Flag unavailable, mismatched or unverified sources. Leave chapter-to-session mapping to Stage 5H. Report the result, give me options for what to do next, and wait for my choice.
 
-> Recheck the prepared handout, slide coverage and searchability, exact question and subpart IDs, and book editions. Return a table of verified results, provisional sources, blockers, and actions. Separate checks you completed from checks that still need files or tools. End with the recommendation for whether to start topic design or resolve a specific gap first.
+## 5G. Report source readiness
 
-## 6. Map topics and design projects
+> Run **Stage 5G — Report source readiness only**. Summarize the reviewed handout, slide, paper and book evidence. Record totals, source versions, gaps and provisional branches. Show what is ready for the next stage and the decisions needed for unresolved inputs. Report the result, give me options for what to do next, and wait for my choice.
 
-> Run stage 6 from my source-readiness report. Map each handout topic to exact slide pages, question IDs, and supporting readings or labs. Group related weeks by prerequisites and learning sequence. Give every week a project home, including provisional weeks. Propose short project names, scope, and initial file counts. Ask me to resolve only decisions that change the groups.
+## 5H. Create or review the MasterMap
 
-## 7. Allocate exact readings
+> Run **Stage 5H — Create or review the MasterMap only**. Use the reviewed handout, slide ledger and verified contents pages to build Books/MasterMap.md. If a draft exists, review it against those inputs and preserve useful work. Include session, topic, slide page, book edition, exact section, rationale and status. Report the result, give me options for what to do next, and wait for my choice.
 
-> Run stage 7 for the proposed groups. List the exact excerpts each project needs, what each one adds, the supporting page range, and whether the file is ready or reserved. Identify any relevant focused question-bank PDF and source notes. Recount the final allocations against my upload budget. Give me the project design and file lists to review before packaging.
+## 6A. Map the evidence
 
-## 8. Write tutor instructions
+> Run **Stage 6A — Map the evidence only**. Join the approved source records by handout topic. Keep exact slide, paper and reading references and visible provenance. Report unresolved gaps before choosing project groupings. Report the result, give me options for what to do next, and wait for my choice.
 
-> Run stage 8 for the approved groups. Draft a separate instruction block and first-chat prompt for each project. Include its subject scope, source priorities, exact handling of missing or fallback slides, practice and tutoring rules, and a short progress handoff. Give me a continuation prompt for returning later. Keep each instruction block under the configured character limit and consistent with the upload list.
+## 6B. Design the topic projects
+
+> Run **Stage 6B — Design the topic projects only**. Use the evidence map to group related topics and place every verified or provisional session. Propose short names and rough file counts. Leave file allocation and tutor instructions to their own stages. Report the result, give me options for what to do next, and wait for my choice.
+
+## 7. Allocate the project files
+
+> Run **Stage 7 — Allocate the project files only**. Review each proposed group. Allocate exact sources and reading extracts, produce focused banks from the reviewed master, and count generated files plus reservations. Show the list for review before instructions or packaging. Report the result, give me options for what to do next, and wait for my choice.
+
+## 8. Write the tutor instructions
+
+> Run **Stage 8 — Write the tutor instructions only**. Write a separate instruction block and first-chat prompt for each approved group. Include scope, source priority, handling of fallbacks, practice rules, and progress handoff. Check lengths for the target platform. Report the result, give me options for what to do next, and wait for my choice.
 
 ## 9. Design the first study session
 
-> Run stage 9 for [one verified topic]. Draft a session outline with a time estimate, a plain-language explanation, a small example, and one exercise I can attempt. Show an optional coding or exam practice path if it fits the topic. Cite the reviewed sources. Use labeled alternatives if authentic questions or lab files are unavailable. Give me the first message to paste into my study chat.
+> Run **Stage 9 — Design the first study session only**. Plan one verified topic for the selected study project. Include an adjustable time estimate, a small example and a task the learner can try. Cite the evidence and label any newly authored practice. Report the result, give me options for what to do next, and wait for my choice.
 
-## 10. Validate, package, and pilot
+## 10A. Validate the plan
 
-> Run stage 10 for my reviewed plan. Validate exact sources, reserved slots, account budget and instruction lengths. Package the local files if you have access to the builder. Otherwise give me the exact filenames, instructions and setup actions for one topic. Give me a pilot that checks source citations, one diagram or example, a question’s provenance and an answer about missing material. Record which checks were local and which I still need to run in the study chat.
+> Run **Stage 10A — Validate the plan only**. Check the finished plan, required files, projected counts and instruction lengths. Run the local builder in validation or preview mode if available. Report what will be generated. Leave writing the upload pack to Stage 10B. Report the result, give me options for what to do next, and wait for my choice.
 
-## 11. Review or refresh a pack
+## 10B. Package the local files
 
-> Run stage 11 for [course or project]. Compare the new sources with my existing plan and register. Preview additions, replacements and removals; list projects with changes to their instructions or upload files. Check the budget after the change and preserve study progress. Stop after the preview so I can review the proposed change.
+> Run **Stage 10B — Package the local files only**. Build from the approved plan. Verify the on-disk upload folders, exact files, counts, and instructions. If local build tools are unavailable, give the exact manual packaging steps. Report the result, give me options for what to do next, and wait for my choice.
 
-To apply a reviewed change:
+## 10C. Pilot one online study project
 
-> Apply the refresh I just reviewed. Use the existing plan and output location. Recheck the resulting files, source status and study progress. Give me the exact changes to make in my online Project, Gem, or chat.
+> Run **Stage 10C — Pilot one online study project only**. Review a pilot for one topic. Check its source citations, one visual or worked example, provenance of a question, and response to a missing source. If I need to perform a check in the study app, tell me exactly what to run. Report the result, give me options for what to do next, and wait for my choice.
 
-## 12. Deliver and hand off
+## 11A. Preview a refresh
 
-> Run stage 12. Give me a setup index with each project’s scope, names of files to attach, instructions to paste and starting prompt. Include the source-readiness and validation results, remaining gaps, and how to continue from the current state. Tell me one next action I can take.
+> Run **Stage 11A — Preview a refresh only**. Compare newly reviewed evidence with the existing plan, sources and progress. Preview the exact changes, including revised counts, without applying them. Ask whether to apply, revise, or pause. Report the result, give me options for what to do next, and wait for my choice.
+
+## 11B. Apply the reviewed refresh
+
+> Run **Stage 11B — Apply the reviewed refresh only**. Apply the reviewed changes to the existing pack. Recheck the resulting files, source status and study progress. Tell me which online sources or settings I need to update. Report the result, give me options for what to do next, and wait for my choice.
+
+## 12. Deliver the setup
+
+> Run **Stage 12 — Deliver the setup only**. Give me a concise setup index with each project's scope, files, instructions and starting prompt. Link the readiness report and validation results and summarize any remaining work. Report the result, give me options for what to do next, and wait for my choice.
+
+## Resume after a prior run jumped ahead
+
+> Show the current stage, what was actually verified, and where its output is. Keep any work produced ahead of its stage as a draft for later review. Give me the next eligible stage, a review option and a pause option. Wait for my choice.
 
 ## Resume in a new chat
 
-> Continue my Study Companion Builder workflow from this handoff. Subject and term [details]; platform and file budget [details]; last verified stage [number and outcome]; artifacts or files available here [list]; decisions and exceptions [details]; next task [stage or goal]. Reuse the verified work and identify the next unfinished step. Ask for a missing file only if the step depends on it.
-
-After setup, each generated project also has its own starting and continuation prompts for studying the course.
+> Continue from this handoff for [subject]. Last verified stage [ID, evidence and files]. Current blocker [detail, if any]. I choose [one stage or review action]. Reuse confirmed work, stay within that stage, and stop after showing the next choices.

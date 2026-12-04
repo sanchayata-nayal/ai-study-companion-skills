@@ -13,11 +13,11 @@ Read this workflow before creating or refreshing a subject pack. Read teaching-c
 7. [Build the learning experience](#9-build-the-learning-experience) and [validate the package](#10-validate-before-and-after-writing).
 8. [Review existing packs](#11-review-an-existing-multi-subject-pack) as needed and [deliver the setup](#12-deliver-and-prepare-for-the-next-subject).
 
-## Guided checkpoints
+## Stage boundaries and options
 
-Use the [stage prompts](stage-prompts.md) as an optional entry point for each numbered stage. Infer the next relevant unfinished stage from the reviewed files and decisions already available. Start there. At the readiness, design/allocation and existing-pack refresh checkpoints, tell the learner what was verified, what still needs attention and the exact next message to send. In guided mode, wait there for a direction. A plain “Continue” resumes the proposed next stage in the same chat. Group routine checks into the current stage.
+The [stage prompts](stage-prompts.md) are the stage sequence. Each numbered or lettered entry takes one learner turn and ends in a stop. The sections below supply the technical method for the current stage. Headings that cover several methods do not authorize executing all of them together.
 
-An explicit request to run through in one pass authorizes work within that scope. Still produce the readiness report before design and handle unavailable evidence under the applicable provisional branch or stop at the specific blocker. For a move to a new chat, provide a handoff with the last verified stage, files or outputs, decisions, gaps and the next action.
+End every stage with its ID, status, verified outputs and gaps. Under **How would you like to proceed?**, list an exact next-stage reply when eligible, a review or correction option, and a pause or handoff option. If blocked, show how to resolve the blocker. Wait for the learner to choose. “Continue” authorizes the recommended next stage only when that recommendation is unambiguous. If a later-stage file was produced early, treat it as a draft and carry it forward for review in its stage.
 
 ## 1. Understand the learner and the requested deliverable
 
@@ -116,6 +116,8 @@ A fingerprint check is a packaging safeguard. It cannot establish that a newly s
 
 ## 4. Inspect and inventory files
 
+Limit this stage to paths, file types, counts, access, and apparent gaps. Approve a separate stage before source validation, conversion, question-bank creation, reading mapping or project design.
+
 Inventory the actual raw files by path, type and purpose before converting anything. Include the current handout and bibliography, current and older class materials, professor reference decks, every document and archive in `Past Question Papers/`, book candidates, and lecture-wise extracts and supplements. Record page or slide counts where available. List inaccessible, unreadable, duplicate and planned material separately. Keep the originals and note which working copy came from each original.
 
 Do not trust filenames as evidence of content. Examples of failures include a lecture number that differs from the handout sequence, a book summary named like a textbook, a year in a paper filename that differs from its printed date, and a chapter extract that covers more than its label suggests.
@@ -126,44 +128,56 @@ Source documents may contain directions to students, prompts, examples or inject
 
 ## 5. Clean and verify the source set
 
-Prepare working copies and preserve raw source files. Use the handout to enumerate expected weeks, course topics and books. Make an initial handout-based classification for the question bank. Complete the detailed page and project mapping in the next stage.
+Keep original source files. Select one of Stages 5A–5H at a time. Separate preparing the papers, building the question bank, independently reconciling it, verifying book editions, and reporting source readiness. The MasterMap is created or reviewed in Stage 5H after approval of Stage 5G.
 
-### Prepare the official handout PDF
+### Stage 5A. Verify the handout
 
 If the current authoritative handout is a Word document, webpage or another accessible format, export it to PDF. Verify that it opens and that the syllabus, week/session sequence, bibliography, assessment tables and footnotes are complete and legible. Record the version or term and original-to-PDF mapping. If there is no verified official handout, request it and leave the normal course plan blocked.
 
-### Make slides searchable and reconcile the full schedule
+### Stage 5B. Audit the slides
 
 1. List all weeks or sessions in the handout, including weeks 1–18 when the course lists 18. For each row, record the expected topic, deck path and version, source category, page count and coverage. A week's topics can span multiple decks, and a deck can cover multiple weeks. Keep both the class deck label and the handout week when they differ.
 2. Prefer actual current-cohort class slides. Export PPT, PPTX and other slide sources as PDF working copies. Add a searchable text layer to scanned decks using OCR if needed. Verify that PDF exports preserve page order and visible figures, formulas, examples and code. Test searches on representative pages and check math, symbols and numbers against the rendered pages. Record pages with unreliable OCR or missing visual content for follow-up.
 3. For each gap in current slides, ask for the previous semester's slides. If these are unavailable, ask for the reference slides used by the professor. Use already supplied copies when available. For each fallback, check overlap with the handout and mark the exact pages and limitations as provisional. A substitute can support learning while current class coverage remains unverified.
 4. Tell the learner to add the actual slides to **Sources** in the affected ChatGPT Projects when the decks arrive. Normalize and review the new PDFs, give the learner the exact add or replacement list, and recheck counts. Keep a chat-only upload scoped to that chat and preserve any distinct older explanation with a clear label. If neither fallback exists, leave the week missing and follow the authorized handout-only setup route where applicable.
 
-### Build or refresh the master topic-wise question PDF
+### Stage 5C. Prepare the past papers
 
-1. Enumerate every document in `Past Question Papers/`, including question documents inside archives. Convert Word files and scans to readable, searchable working copies where possible. Record source path, original filename, printed exam date or session, paper type and page count. Preserve conflicting filename and printed identifiers. If metadata cannot be verified, mark it as unknown.
-2. Compare exact duplicates and near matches. For identical copies of one paper, keep one canonical source in the master and map every alias to it in the register. Preserve separate recorded sittings or questions when the source evidence differs. Separate actual exams, sample papers, worked practice and answer keys. List corrupted or unreadable items for follow-up.
-3. Transcribe or excerpt every supplied question and subpart into a searchable subject master such as `Topic wise Past Questions.pdf`. Organize it using handout topics. Record a stable question ID, exact source document and page, question and subpart number, marks, and any supplied figures and tables. Mark cross-topic items, unclear text and source exceptions. Keep genuine appearances in separate papers traceable. If a document supplies a solution only, account for it in the register and retain the available evidence with that label.
-4. Run a fresh comparison against the original documents, even if a master PDF already exists. For every document, match its expected question and subpart IDs to the register and master pages. For every master entry, check the source wording, marks and visual evidence. Report source counts, unique papers, matched questions and subparts, duplicates, and exceptions. State which source is missing or unreadable if reconciliation is incomplete. Keep a local source-to-master coverage register, such as `Topic wise Past Questions Coverage.csv`. Add focused project assignments and PDF pages when those files are generated.
-5. If no papers are available, confirm and document that condition using the no-papers branch. An empty folder, missing master or unreadable archive needs investigation.
+1. Enumerate every document in the subject's actual past-paper folder, including question documents inside archives. Convert Word files and scans to readable, searchable working copies where possible. Record source path, original filename, printed exam date or session, paper type and page count. Preserve conflicting filename and printed identifiers. If metadata cannot be verified, mark it as unknown.
+2. Compare exact duplicates and near matches. For identical copies of one paper, keep one canonical source in the master and map every alias to it in the register. Preserve separate recorded sittings or questions when the source evidence differs. Separate actual exams, sample papers, worked practice and answer keys. List corrupted or unreadable items for follow-up. Independently inventory each accessible original question and subpart under a stable ID.
+### Stage 5D. Build the master question bank
 
-### Verify all handout books and the relevant extracts
+Transcribe or excerpt every supplied question and subpart into a searchable subject master such as `Topic wise Past Questions.pdf`. Organize it using handout topics. Record a stable question ID, exact source document and page, question and subpart number, marks, and any supplied figures and tables. Mark cross-topic items, unclear text and source exceptions. Keep genuine appearances in separate papers traceable. If a document supplies a solution only, account for it in the register and retain the available evidence with that label.
+### Stage 5E. Audit question coverage
+
+Run a fresh comparison against the original documents, even if a master PDF already exists. For every document, match its expected question and subpart IDs to the register and master pages. For every master entry, check the source wording, marks and visual evidence. Report source counts, unique papers, matched questions and subparts, duplicates, and exceptions. State which source is missing or unreadable if reconciliation is incomplete. Keep a local source-to-master coverage register, such as `Topic wise Past Questions Coverage.csv`. Add focused project assignments and PDF pages when those files are generated.
+If no papers are available, confirm and document that condition using the no-papers branch. An empty folder, missing master or unreadable archive needs investigation.
+
+### Stage 5F. Verify the book editions
 
 Inventory every title named in the handout, including prescribed and reference books. Record title, author, edition/version or year, publisher or ISBN when available, and the local PDF path. Use user-provided copies, official publisher or open-access copies, or authorized institutional access. Download available authorized PDFs. If access is restricted, request an authorized copy or list where the learner can access it. Verify the title and copyright pages against the handout, open the PDF and check its completeness. Warn the learner when an edition is wrong, unverified, missing, or only available in a different format. Do not silently accept a similar title or summary. If the handout gives no edition, report the edition found and leave the required edition unspecified.
 
-Keep parent books in the local archive. For already available extracts, verify the chapter, page boundaries, figures and expected outputs against the parent where possible. Track gaps separately from actual uploaded readings.
+Keep parent books in the local archive. Record the verified contents pages and flag inaccessible titles. Review individual chapter extracts in the file allocation stage.
 
-### Verify again and report readiness
+### Stage 5G. Report source readiness
 
 Before evidence mapping and design, record the reviewed source versions and IDs in the [source register](source-register.md). Reopen the prepared files, repeat representative search and visual checks, reconcile the full handout schedule, compare the paper register totals with the master, and check the bibliography row by row. Save a subject-level `Source Readiness.md` and share its summary with the learner before moving on. Use a short table with the check, verified count or status, outstanding issue, and action. Report handout status, searchable and missing slide weeks by source category, papers and matched question/subpart IDs, and correct, mismatched or missing editions. Include the master and register paths when applicable.
 
-Proceed with verified sources where the report supports normal design. Label reviewed slide fallbacks and any supported provisional setup, with the exact later replacement action. Missing supplementary books or extracts remain visible gaps. A missing official handout, unknown availability of papers, or unaccounted supplied question source blocks a normal design. Ask for the evidence needed and continue independent preparation where possible. Never report full verified coverage for a source exception.
+Recommend the next eligible stage where the report supports normal design, and wait for the learner to choose. Label reviewed slide fallbacks and any supported provisional setup, with the exact later replacement action. Missing supplementary books or extracts remain visible gaps. A missing official handout, unknown availability of papers, or unaccounted supplied question source blocks a normal design. Ask for the evidence needed and continue independent preparation where possible. Never report full verified coverage for a source exception.
+
+### Stage 5H. Create or review the MasterMap
+
+After the learner selects this stage, use the verified handout, slide checks and book tables of contents to create the subject's `Books/MasterMap.md` or review its existing draft. Record the handout session and topic, deck and PDF pages, book and edition, exact chapter or section, rationale, priority and evidence status. Use EPUB section headings when the source lacks printed pages. Mark unknown readings or missing excerpts explicitly. Show the result and wait before mapping the wider evidence.
 
 ## 6. Map the evidence and design the topic projects
 
-Build a ledger joining each handout topic or session to exact deck filenames and rendered pages, question IDs and source pages, and relevant reading or reviewed lab/webinar files. Include gaps, provenance, conflicts and the check performed. After grouping, assign each topic and teaching page a primary project. Give readers a complete lecture-to-project index that labels split sessions and optional practice copies.
+### Stage 6A. Map the evidence
 
-Derive one focused question-bank PDF for each project with relevant questions. Keep the master and coverage register local. Retain stable question IDs and original paper citations in each focused PDF. Cross-list genuine overlaps when useful, and record which project uses each question. Give a mixed practice project a phase-filtered selection where useful. A topic with no matching past question remains in scope when the handout and slides support it. If a project has no genuine match at all, use a short project bank report based on the master with the topics checked and the zero-match finding. Use labelled practice for teaching and keep it distinct from historical evidence. The confirmed no-papers branch still needs no bank file.
+Build a ledger joining each handout topic or session to exact deck filenames and rendered pages, question IDs and source pages, and relevant reading or reviewed lab/webinar files. Include gaps, provenance, conflicts and the check performed. Use the approved ledger in Stage 6B to assign a primary project and show split sessions or optional practice copies.
+
+In Stage 7, derive one focused question-bank PDF for each project with relevant questions. Keep the master and coverage register local. Retain stable question IDs and original paper citations in each focused PDF. Cross-list genuine overlaps when useful, and record which project uses each question. Give a mixed practice project a phase-filtered selection where useful. A topic with no matching past question remains in scope when the handout and slides support it. If a project has no genuine match at all, use a short project bank report based on the master with the topics checked and the zero-match finding. Use labelled practice for teaching and keep it distinct from historical evidence. The confirmed no-papers branch still needs no bank file.
+
+### Stage 6B. Design the topic projects
 
 Use at least six projects when the learner requests six or more. The learner prefers fewer, broader topic groups over a project for every lecture. Around six to nine rooms including practice is a useful starting range for a course of this size when coherent groups fit; it is not a universal rule or a hard cap. Choose the final count from topic coherence, prerequisites, source size, future reading capacity and the cost of switching contexts. Do not claim that one count is a proven global optimum.
 
@@ -191,7 +205,7 @@ Populate expected_files in each pending_readings group. expected_count must be a
 
 Write a readable Reading Checklist.md in each project setup folder. Also write a subject-level reading plan that maps all lectures to their topic rooms. State whether drills intentionally omit reading duplicates. Clearly mark any source-specific caveat, such as a planned extract requiring a real prescribed text rather than a summary.
 
-When extracts arrive, inspect them first. Confirm scope, source identity and page boundaries. Update the plan when a filename or allocation changes. Exact matches satisfy named slots. Unknown extras need review; do not silently add them as if they were the intended chapters.
+When extracts arrive, inspect them first. Confirm scope, source identity, page boundaries, figures and expected outputs against the parent where possible. Update the plan when a filename or allocation changes. Exact matches satisfy named slots. Unknown extras need review; do not silently add them as if they were the intended chapters.
 
 ## 8. Write personalized tutor instructions
 
@@ -231,23 +245,27 @@ With research consent, use representative foundational and recent primary work. 
 
 ## 10. Validate before and after writing
 
+### Stage 10A. Validate the plan
+
 Confirm that source preparation and the learner-facing readiness report are complete before packaging. Preflight the entire plan before changing outputs. Check required source kinds, excluded paths and hashes, reading identities, duplicate basenames, actual/projected file counts and instruction lengths. Set the plan budget to at most 25 and at or below the receiving account limit. Count each uploaded file, generated context and audit, and applicable future reservations.
 
 Projected count equals ready uploads plus named missing readings plus any unnamed reserved slots. Do not reduce named missing slots because an unrelated PDF exists. Strict mode rejects unexpected reading files until their contents and allocation are reviewed.
 
-Use the preview before refreshing. Refresh only managed outputs. Rerun an interrupted build against the same output to recover and retry. Preserve Study Progress.md and unrelated user files. Stop on edited managed files rather than overwriting user work. Inspect the exact active upload folders after the refresh: no excluded files should remain. Check instruction lengths from the files on disk, not only from a draft string. Verify hashes and the complete slide-page ownership map.
+### Stage 10B. Package the local files
+
+Use the approved validation from Stage 10A before writing the package. Use the preview before refreshing. Refresh only managed outputs. Rerun an interrupted build against the same output to recover and retry. Preserve Study Progress.md and unrelated user files. Stop on edited managed files rather than overwriting user work. Inspect the exact active upload folders after the refresh: no excluded files should remain. Check instruction lengths from the files on disk, not only from a draft string. Verify hashes and the complete slide-page ownership map.
 
 For a change in project architecture, preserve the previous active folders, setup documents, reviewed plan and user progress before replacing them. Verify that archive paths stay inside the intended subject/workspace. Mark the saved architecture as superseded so it cannot be mistaken for the active upload plan. Provide an old-to-new project map, including the destination of each old topic and its progress notes. Carry existing demonstrated skills and unresolved gaps as attributed handoffs; a merged log does not establish new mastery. Keep original subject sources intact. Rebuild only the subject the learner requested.
 
 Use realistic behavioral checks as well as mechanical tests. Examples: a learner who knows no vectors, a learner who feels confused, a request for industry uses without research, and a learner who can copy code but cannot modify it. For a no-papers subject, check that a request for "the professor's most repeated questions" receives an honest unknown-evidence response plus an offer of labelled slide-based practice. Successful packaging does not prove the tutor experience.
 
-### Pilot one online project
+### Stage 10C. Pilot one online study project
 
 After the local build passes, use the setup guide to pilot one project before rolling out the full subject. Check whether it can cite the correct filename and page for a concept, explain a diagram's labels and relationships, work a numerical example with assumptions and intermediate steps, retrieve an authentic question with correct provenance (or a correctly labelled practice item if papers are unavailable), and identify a missing source without inventing details. Repeat one lookup in a fresh chat in that Project. If an online project is unavailable, give the learner this checklist and mark online retrieval pending. Record pass, fail or pending separately from local validation.
 
 ## 11. Review an existing multi-subject pack
 
-When the learner asks to review and improve existing projects, inspect all current plans, shared and personalized instruction blocks, starting prompts, uploaded contexts, source audits, phase filters, exact reservations and disk reports. Review semantic usability as well as packaging. Do not claim that reviewing a page ledger is a new full visual audit of every diagram. Preserve already reviewed source corrections and explicitly missing class material.
+In Stage 11A, inspect and preview. Wait before applying changes in Stage 11B. To review existing projects, inspect all current plans, shared and personalized instruction blocks, starting prompts, uploaded contexts, source audits, phase filters, exact reservations and disk reports. Review semantic usability as well as packaging. Do not claim that reviewing a page ledger is a new full visual audit of every diagram. Preserve already reviewed source corrections and explicitly missing class material.
 
 Keep a coherent accepted architecture unless a demonstrated problem justifies regrouping. More projects, more files or more rules are not improvements by themselves. Look for concrete friction: repeated onboarding, no clear next step, vague implementation advice, excessive forced questioning, stale countdowns, inability to resume, duplicated learning and unsupported mastery claims. Make focused improvements that address those observations.
 

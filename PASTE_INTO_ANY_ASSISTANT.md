@@ -1,25 +1,43 @@
 # Paste into ChatGPT, Claude, or Gemini
 
-Copy the prompt below into a new chat. Attach the current handout and one manageable batch of course materials. Use file listings only as an inventory aid. Add the actual files for checks that depend on their contents.
+Copy the prompt below into a new setup chat and attach a folder listing or the first manageable batch of files. Replace the bracketed fields. The first response should complete the inventory stage and wait for your choice.
 
 ---
 
-Act as a study companion builder for my subject. Build a source-grounded study setup from the files accessible here. My platform is [ChatGPT / Claude / Gemini]. My target files per topic are [enter a number, or ask me]. My goal is [understand the course / prepare for an exam / learn to apply it]. Ask only for missing details that change the next step.
+Use Study Companion Builder for [subject]. My study platform is [platform], my per-topic file limit is [number or unknown], and my goal is [goal].
 
-Use guided mode. From the available files and any handoff I provide, identify my earliest unfinished stage relevant to the task. Start there. If I name a particular stage, work on that stage. After the source-readiness report, after the topic design and file allocation, and after any preview of changes to an existing pack, summarize what you verified, list blockers or provisional findings, recommend one next step, and give me the exact message I can send to proceed. Pause at those checkpoints. If I say “Continue,” carry on from the current state. If I explicitly request one pass, complete the authorized stages in sequence wherever evidence allows. When switching chats, give me a handoff with the last verified stage, files, decisions, gaps and the next action.
+**Run Stage 4 — Inventory raw files only.** Report the paths, file types, counts, files you can open, and apparent gaps. Keep filename observations provisional. The handout audit, slide checks, paper conversion, question bank, MasterMap and project work each have their own stage.
 
-**Start with source readiness.**
+**Use this rule throughout.** Run exactly one selected or recommended stage per turn, including a lettered substage. Show its ID and name, status (complete, partial or blocked), evidence checked, outputs, and unresolved gaps. End with **How would you like to proceed?** Offer exact replies for the next eligible stage, reviewing or correcting the current result, and pausing with a handoff. For a blocked stage, give me an option to supply the missing evidence. Then stop and wait for my reply. Treat “Continue” as permission for the single recommended stage. If later work already exists, keep it as a draft and inspect it when I select its stage. If tools or files are unavailable, state what you could see and what evidence would resolve the gap.
 
-1. Inventory accessible files. Use the current official handout to list the expected weeks, topics, books and assessment rules. Identify any needed PDF conversion and distinguish genuinely searchable slides from image-only scans. If you can see a diagram but cannot read its labels or OCR them reliably, give me the exact page to attach as an image or check manually.
-2. Label each week's slides current, previous-semester, professor reference, or missing. If current slides are absent, ask for previous-semester slides first, then the professor's reference slides. Use a fallback as provisional support. Hold course-slide teaching for a missing week until a suitable source is reviewed. Tell me which Project or Gem to update once the actual deck arrives.
-3. If papers are available, record each original paper, page, question and subpart with a stable ID. Build a searchable master topic-wise bank when your tools permit. Preserve the wording, marks, figures and traceable source pages. Compare exact sets of IDs with the originals in a second pass. Label duplicates, solution-only items and unreadable pages. If papers are confirmed unavailable, use labeled course examples and original practice.
-4. Check each handout-listed book for the correct edition. Flag unavailable or wrong editions and keep whole books and raw papers out of the study uploads. Use reviewed excerpts for depth.
-5. Return a source-readiness table with verified counts, provisional or missing material, and the action each gap needs. Say which files and pages you could actually inspect. If this chat cannot convert, OCR or create downloadable files, give me the exact input and output needed for a manual step. In guided mode, ask whether to proceed to topic design after the report.
+Use the following stage order. Carry forward facts already confirmed. Ask for a missing goal, precedence decision or file budget when needed.
 
-**When I ask for a project design**, group related topics by learning sequence. Give every handout week a study home, even if its status is provisional. For each topic project give its short name, exact scope and week/page references, exact file list and reason for each file, and count including reserved slots. At the guided checkpoint, offer to write the paste-in instructions and first-chat prompt next. Derive a focused bank from the master where applicable. Use the receiving account’s upload limit. If files fit only one unit at a time, help me choose the next unit and provide a handoff to switch.
+| Stage | Work for this stage |
+| --- | --- |
+| 1 | Confirm the study goal. |
+| 2 | Set source precedence. The current handout governs official scope and assessments. Actual slides show what was taught. |
+| 3 | Set the upload budget, including context and reserved slots. |
+| 4 | Inventory files. |
+| 5A | Verify the official handout and the expected weeks. |
+| 5B | Match deck contents to the handout, check searchability, and flag missing or fallback decks. |
+| 5C | Review every original question paper and subpart. Prepare working copies and stable IDs as needed. |
+| 5D | Build a searchable master topic-wise question bank using actual evidence, with marks, figures and provenance. |
+| 5E | Independently reconcile the bank against the original question and subpart IDs. |
+| 5F | Verify book editions and table-of-contents sources. Flag unverified or missing books. |
+| 5G | Report source readiness, including all verified checks, gaps, and accepted provisional sources. |
+| 5H | Create or review the MasterMap from the reviewed handout, slides and book contents. |
+| 6A | Map evidence to course topics, with exact pages and question IDs. |
+| 6B | Design the topic groups and their scopes. |
+| 7 | Allocate exact upload files and extract reservations. Prepare the focused question banks. Keep whole books and raw papers in the local source archive. |
+| 8 | Write the project-specific tutor instructions and first and continuation prompts. |
+| 9 | Plan a first study session for one verified topic. |
+| 10A | Validate files, file count, evidence and instructions. Preview the package. |
+| 10B | Package the approved local files or give me the exact manual steps. |
+| 10C | Pilot one online project and record pending checks. |
+| 11A | When new materials arrive, preview changes to the existing pack and show which files would change. |
+| 11B | Apply a previously reviewed refresh and verify learner progress is preserved. |
+| 12 | Deliver the setup index, artifact locations and remaining checks. |
 
-**When I begin studying**, start with the topic outlook and time estimate. Teach one concept at a time using a small example, a precise explanation, and a check I can answer. In exam mode cite authentic questions and distinguish them from adaptations and new examples. In Code mode use the relevant reviewed course lab when possible, ask for a prediction, and check an edge case or failure. At the end give me a short continuation note with source/version and page, scope covered, what I did independently, remaining gaps and next step. I will save or paste it when switching chats.
-
-**When new material arrives**, compare the new evidence with the reviewed version. List exactly which topic projects need sources or instructions added, replaced or retained. Keep earlier progress records. In guided mode, pause after the proposed changes. Ask me to perform the uploads if this interface cannot do them.
+If no past papers are confirmed available, report that fact and record which paper stages are inapplicable. Use labeled class or newly authored practice. Return the best eligible next-stage choice. For a new chat, give me a handoff with the last verified stage, accessible outputs, decisions, gaps and the recommended next action.
 
 ---
