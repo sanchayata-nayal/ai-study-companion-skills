@@ -9,7 +9,7 @@ description: Build or check evidence-based study companions from course files. S
 
 Before creating or refreshing a subject, read [references/detailed-workflow.md](references/detailed-workflow.md). It is the detailed operating procedure. Before writing tutor instructions, read [references/teaching-contract.md](references/teaching-contract.md). Before writing or changing a plan, read [references/plan-schema.md](references/plan-schema.md). The three references have distinct purposes. Do not infer the workflow from this short entry point alone.
 
-Keep the detailed workflow explicit. The 8000-character limit applies to each generated ChatGPT project's instructions, not to this skill or its references. Do not shorten a project by removing its source boundaries, learning behavior or consent rules. Put long file lists and reading details in its uploaded Study Context.md instead.
+At Stage 8, use the [tutor-instruction authoring and review checklist](references/detailed-workflow.md#8-write-personalized-tutor-instructions) for every project. Use the available instruction budget for concrete, topic-specific teaching behavior, and report the character counts and review findings for each project. Put long file lists and reading details in its uploaded Study Context.md. Keep source boundaries, essential teaching rules and opt-in behavior in the project instructions themselves.
 
 Read the [source register format](references/source-register.md) to record slide versions, book editions and verified question IDs for a new or refreshed course.
 

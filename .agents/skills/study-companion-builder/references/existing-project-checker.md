@@ -38,7 +38,7 @@ At **every** stage, end by asking **“Any comments or corrections before we mov
 | 6A · Map the evidence | Check which source pages, questions, readings and lab files support each topic. |
 | 6B · Design the topic projects | Review current boundaries, prerequisites and missing or duplicated topics. Propose changes only where evidence warrants them. |
 | 7 · Allocate the project files | Compare actual allocations with exact readings, focused banks, excluded whole books and reserved file slots. |
-| 8 · Write the tutor instructions | Audit existing scope, citation rules, stage behavior where relevant, four optional study modes, and prompts. Identify the exact change needed. |
+| 8 · Write the tutor instructions | Read every in-scope instruction block and compare it with its plan and the [Stage 8 checklist](detailed-workflow.md#8-write-personalized-tutor-instructions). Report both character counts, missing teaching behaviors or project-specific details, and any reason for a shorter draft. Check the four modes and prompt consistency. Propose exact corrections for review. |
 | 9 · Design the first study session | Review one small session outline and a practice path. Include the optional mode choices. |
 | 10A · Validate the plan | Compare the local plan/manifest with the files, length limits and project budget. Report any check you could not run. |
 | 10B · Package the local files | In checker mode, inspect the current package and identify differences. Record corrections as proposals. |

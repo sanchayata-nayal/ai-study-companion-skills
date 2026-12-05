@@ -31,7 +31,7 @@ Use the following stage order. Carry forward facts already confirmed. Ask for a 
 | 6A | Map evidence to course topics, with exact pages and question IDs. |
 | 6B | Design the topic groups and their scopes. |
 | 7 | Allocate exact upload files and extract reservations. Prepare the focused question banks. Keep whole books and raw papers in the local source archive. |
-| 8 | Review or write the project-specific instructions and prompts. Check that all four study modes are available. |
+| 8 | Write or audit a separate paste-ready instruction block for each project. Check topic-specific teaching, source boundaries, exam practice, progress handoff and the four study modes. Report instruction lengths and gaps by project. |
 | 9 | Plan a first study session for one verified topic. |
 | 10A | Validate files, file count, evidence and instructions. Preview the package. |
 | 10B | Package the approved local files or give me the exact manual steps. |
@@ -42,6 +42,7 @@ Use the following stage order. Carry forward facts already confirmed. Ask for a 
 
 If no past papers are confirmed available, report that fact and record which paper stages are inapplicable. Use labeled class or newly authored practice. Return the best eligible next-stage choice. For a new chat, give me a handoff with the last verified stage, accessible outputs, decisions, gaps and the recommended next action.
 
+**When we reach Stage 8**, use each project's verified units and prerequisites, an opening and resume routine, citation and missing-source rules, a teaching sequence with a check for understanding, a small build or worked practice with failure checks, exam-phase rules, progress handoff and topic-specific mode choices. Keep the rules the tutor needs for each session in the instructions. Put long inventories and recipes in Study Context. If I attach another subject's instructions, use their structure and level of detail and use our course sources for facts. For an 8,000-character ChatGPT field, aim for 7,300–7,900 and keep both Unicode and UTF-16 counts below 8,000. Explain any shorter draft and adapt to a verified lower platform limit.
 
 **When new actual slides arrive**, start at Stage 5B for the incoming deck. Verify its version and exact handout/topic coverage, then stop. Update the affected source readiness at Stage 5G. Preview specific add/replace/keep decisions and upload counts at Stage 11A, and apply only after approval at Stage 11B. Tell me which verified PDF to add under Sources in the affected online Project. Verify one citation to the new slide in a fresh chat at Stage 10C. Keep any useful fallback pages labeled as supplementary.
 

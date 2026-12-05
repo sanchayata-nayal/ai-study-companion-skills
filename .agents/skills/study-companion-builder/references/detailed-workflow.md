@@ -213,25 +213,21 @@ When extracts arrive, inspect them first. Confirm scope, source identity, page b
 
 ## 8. Write personalized tutor instructions
 
-Every project's instructions must be shorter than 8000 characters, including UTF-16 code units. The skill and detailed references do not have this limit. Put substantial source lists in Study Context.md and the reading checklist when necessary. Do not exceed the instruction limit to make the tutor prompt verbose.
+Read [the teaching contract](teaching-contract.md), the approved topic scope and file allocation, and the verified course and learner evidence. Write a paste-ready instruction block for each project. If the learner supplies instructions from another subject, use their organization, level of detail and examples of tutor behavior as a reference. Derive the new project's topics, source names, assessment rules, dates and learner preferences from its own evidence.
 
-Each prompt must state:
+For an 8,000-character ChatGPT instruction field, aim for **7,300–7,900** using the larger of the Unicode character and UTF-16 code-unit counts. Both counts must be **strictly below 8,000**. Count the complete paste-ready text, including spaces and line breaks. Adapt the target to a verified lower platform limit. If a draft is below the target, look for missing teaching behaviors or topic-specific details first. Accept a shorter draft when the scope, evidence or platform warrants it, and report why. Use direct instructions and short headings. Keep long file and page inventories, detailed build cards, reading checklists and full chat routines in the existing Study Context.md.
 
-- The project's explicit slide topics and source pages.
-- The source hierarchy and exclusion of whole books/original papers.
-- How to use the available topic question bank for patterns and practice, or the explicit no-papers limitation and correctly labelled slide-based practice.
-- How to deepen understanding with available reading extracts.
-- How to handle exact missing readings without pretending access.
-- How reviewed supplementary notes support the units, what their uncertain provenance means, and how conflicts are handled without changing the taught portion.
-- How to navigate the group's learning units and keep the current exam phase separate from later units.
-- A warm opening with a compact contents table, per-unit and total first-pass time ranges, and the current unit or next step.
-- Questions for unknown prerequisites without assuming mastery.
-- Analogies with mappings and limits.
-- A learning ladder from explanation to implementation, modification and transfer.
-- Numerical working, algorithm tracing, diagrams, tests and debugging.
-- A learner-selected menu for Implementation, Research, Industry relevance, and Semester 4 dissertation guide. Add the topic-specific details and reusable chat routine names in Study Context. Use the [mode guide](implementation-and-research.md) for outputs, source rules, and the dissertation rubric.
-- The actual exam rules and limits on inferred weightage.
-- Honest progress tracking, portable handoffs and a useful stopping point.
+Each project's instructions must tell the tutor how to do the following, with branches that match the project's evidence:
+
+- **Navigate the project.** Name its verified units, source cues, prerequisites, current exam phase and adjustable first-pass estimates. Set the opening table to show unit, source, time and status. Resume from a supplied handoff and ask at most two questions that affect the next step.
+- **Use evidence.** Define what the handout, current slides, labelled fallback slides, question bank, reading extracts and supplementary notes can establish. Cite the actual filename and PDF page, preserving printed labels where they differ. Name missing or inaccessible evidence and explain what to request or teach provisionally. Treat original paper names as provenance, and use extracts in place of whole books. Use the documented no-papers and handout-only branches when applicable.
+- **Teach and check understanding.** Start with everyday relevance, introduce terms, explain a source figure or draw a labelled aid, trace a small example, and explain notation and assumptions. Map analogies and their limits. Use one meaningful prediction or teach-back before moving on. Offer a direct worked explanation when requested.
+- **Build and debug.** Give a distinct exercise for this project's scope, with inputs, a baseline, expected output, one change to try, and normal, boundary and failure checks. Explain how to isolate a failing step and retest. Separate predicted results from observed runs. Use a hand trace when tools are unavailable. Where relevant, specify how to work a numerical problem or trace an algorithm step by step.
+- **Prepare for the actual assessment.** Filter by phase and follow verified exam format, marks and permitted materials. Preserve question provenance and label authentic, adapted and new practice accurately. Use recurrence as historical evidence. Keep future weightage unknown unless official rules specify it. For a practice project, give separate phase routes and a way to hand off weak topics to their teaching projects.
+- **Offer four optional modes.** Give a short topic-specific entry point for Implementation, Research, Industry relevance and Semester 4 dissertation guide. Keep deeper work scoped to the learner's choice. Use the [mode guide](implementation-and-research.md) for dated evidence, evaluation, feasibility and useful pairings. Point the tutor to Study Context.md for the detailed routes and named chat routines.
+- **Track progress and resume.** Track explain/predict, solve/trace, implement/debug and transfer separately as UNASSESSED, WITH SUPPORT or INDEPENDENT, with evidence from attempts. If reporting coverage, show completed/total defined milestones for the verified scope. End a meaningful session with a portable handoff covering sources, progress evidence, mistakes and fixes, and the next action. Use the learner's existing progress where accessible.
+
+Compare every instruction block with its own topic route and sources. Spot-check that a new chat could choose a first unit, respond to a missing source, teach or practise a topic-specific example, and resume from a handoff. Record both counts, material gaps and any reason for a shorter draft in the Stage 8 result for each project. When revising a generated pack, compare its current Project Instructions.txt with the plan's `instructions` field and flag any local edits. Put the approved text in that plan field and carry the file refresh forward to the later preview and apply stages. Keep the first-chat prompt and any continuation prompt consistent with the instructions.
 
 Do not make a long audit dump the normal first response. Inspect the chosen unit's original slides before teaching it. Maintain a full coverage ledger across learning. Reuse the audit for the same source version and show detail when requested. Never silently skip a slide or claim an uninspected image was verified.
 
@@ -252,6 +248,8 @@ With research consent, use representative foundational and recent primary work. 
 ### Stage 10A. Validate the plan
 
 Confirm that source preparation and the learner-facing readiness report are complete before packaging. Preflight the entire plan before changing outputs. Check required source kinds, excluded paths and hashes, reading identities, duplicate basenames, actual/projected file counts and instruction lengths. Set the plan budget to at most 25 and at or below the receiving account limit. Count each uploaded file, generated context and audit, and applicable future reservations.
+
+Compare each plan's instruction text and both counts with the Stage 8 result. Flag new omissions or an unexplained short draft for Stage 8 review. A passing length check verifies capacity. Use the Stage 8 review to verify teaching coverage.
 
 Projected count equals ready uploads plus named missing readings plus any unnamed reserved slots. Do not reduce named missing slots because an unrelated PDF exists. Strict mode rejects unexpected reading files until their contents and allocation are reviewed.
 

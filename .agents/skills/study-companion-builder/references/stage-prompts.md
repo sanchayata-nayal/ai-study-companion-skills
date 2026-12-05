@@ -27,7 +27,7 @@ See the [existing-project checker](existing-project-checker.md) for what to insp
 | [6A. Map the evidence](#6a-map-the-evidence) | A joined evidence map across sessions, slides, questions, readings and labs. |
 | [6B. Design the topic projects](#6b-design-the-topic-projects) | Proposed topic groups, prerequisites, and initial file counts. |
 | [7. Allocate the project files](#7-allocate-the-project-files) | Exact upload lists, focused question banks, extract reservations and counts. |
-| [8. Write the tutor instructions](#8-write-the-tutor-instructions) | Project instructions, starter prompts, and continuation prompts. |
+| [8. Write the tutor instructions](#8-write-the-tutor-instructions) | Project-specific instructions, a teaching-coverage and character-count review, starter prompts, and continuation prompts. |
 | [9. Design the first study session](#9-design-the-first-study-session) | A short first session and one practice path. |
 | [10A. Validate the plan](#10a-validate-the-plan) | A validation report and exact changes for review. |
 | [10B. Package the local files](#10b-package-the-local-files) | The verified local upload pack. |
@@ -98,7 +98,11 @@ See the [existing-project checker](existing-project-checker.md) for what to insp
 
 ## 8. Write the tutor instructions
 
-> Run **Stage 8 — Write the tutor instructions only**. Write a separate instruction block and first-chat prompt for each approved group. Include scope, source priority, fallbacks, practice rules, progress handoff and the four optional study modes. Check lengths for the target platform. Report the result, give me options for what to do next, and wait for my choice.
+> Run **Stage 8 — Write the tutor instructions only**. Use the teaching contract and the Stage 8 checklist to write separate, paste-ready instructions and a first-chat prompt for each approved group. Give each project its own unit route, source and exam rules, teach-and-build steps, practice, progress handoff, and four optional study modes. For an 8,000-character ChatGPT field, aim for 7,300–7,900 and keep both Unicode and UTF-16 counts below 8,000. Adapt to a verified lower platform limit. Report those counts and teaching coverage by project, with a reason for any shorter draft. Show my choices and wait.
+
+**Revisit Stage 8 for an existing pack** when its topic scopes and sources are already reviewed. Attach a reference instruction file if you have one.
+
+> Run **Stage 8 — Tutor instruction correction only** for every project in [subject folder]. Read the actual instructions, plan, teaching contract and approved course sources. Use my attached example, if supplied, for structure and depth. Use this subject's evidence for all course and learner facts. Show a per-project table with old and proposed Unicode/UTF-16 counts, teaching gaps, and what the revision adds. Draft the revised `instructions` fields, or edit those fields if I have approved the correction. Keep the existing packs, source files, study progress and online settings intact during this stage. Show what to review next and wait for my choice before validation or refresh.
 
 ## 9. Design the first study session
 
